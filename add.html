@@ -1,0 +1,216 @@
+<html>
+
+<head>
+    <title>SALES MANAGEMENT</title>
+    <link rel="stylesheet" href="static/css/astyle.css" />
+    <link rel="stylesheet" href="static/css/responsive.css" />
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+    }
+    header {
+      background: #111;
+      color: #ffcc00;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .container {
+      width: 95%;
+      margin: 20px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #111;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #ffcc00;
+      padding-bottom: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    table th, table td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+    table th {
+      background: #111;
+      color: #ffcc00;
+    }
+    table tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+    table tr:hover {
+      background: #e6f0ff;
+      transition: 0.3s;
+    }
+
+    /* Status badges */
+    .status {
+      padding: 5px 10px;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 12px;
+      color: white;
+    }
+    .pending { background: #ffc107; color: #111; }
+    .approved { background: #28a745; }
+    .rejected { background: #dc3545; }
+
+    /* Buttons */
+    .btn {
+      padding: 6px 12px;
+      margin: 2px;
+      border: none;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn-view { background: #007bff; color: white; }
+    .btn-view:hover { background: #0056b3; }
+    .btn-approve { background: #28a745; color: white; }
+    .btn-approve:hover { background: #1e7e34; }
+    .btn-reject { background: #dc3545; color: white; }
+    .btn-reject:hover { background: #a71d2a; }
+  </style>
+</head>
+
+<body>
+    <header>
+        <div class="logosec">
+            <div class="logo">SALES MANAGEMENT</div>
+            <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210182541/Untitled-design-(30).png"
+                class="icn menuicn" id="menuicn" alt="menu-icon" />
+        </div>
+        <div class="searchbar">
+            <input type="text" placeholder="Search" />
+            <div class="searchbtn">
+                <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210180758/Untitled-design-(28).png"
+                    class="icn srchicn" alt="search-icon" />
+            </div>
+        </div>
+
+        <div class="message">
+            <div class="circle"></div>
+            <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210183322/8.png" class="icn" alt="" />
+            <div class="dp">
+                <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210180014/profile-removebg-preview.png"
+                    class="dpicn" alt="dp" />
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="navcontainer">
+            <nav class="nav">
+                <div class="nav-upper-options">
+                    <div class="nav-option option1">
+                        <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210182148/Untitled-design-(29).png"
+                            class="nav-img" alt="dashboard" />
+                        <h3>Dashboard</h3>
+                    </div>
+
+                    <div class="option2 nav-option">
+                        <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210183322/9.png"
+                            class="nav-img" alt="articles" />
+                        <h3><a href="add.html">SALES MANAGEMENT</a></h3>
+                    </div>
+
+                    <div class="nav-option option3">
+                        <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210183320/5.png"
+                            class="nav-img" alt="report" />
+                        <h3>Report</h3>
+                    </div>
+
+                    
+
+                    
+
+                    <div class="nav-option logout">
+                        <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210183321/7.png"
+                            class="nav-img" alt="logout" />
+                        <h3>Logout</h3>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="main">
+            <div class="searchbar2">
+                <input type="text" name="" id="" placeholder="Search" />
+                <div class="searchbtn">
+                    <img src="https://media.geeksforgeeks.org/wp-content/uploads/20221210180758/Untitled-design-(28).png"
+                        class="icn srchicn" alt="search-button" />
+                </div>
+            </div>
+
+
+            <div class="report-container">
+                
+                    
+                        <h2>SALES </h2>
+                        <form action = "http://localhost:5000/addjob" method = "post">
+  <div class="container">
+    <h1>SALES MANAGEMENT</h1>
+    <p>Please fill in this form to create new Job.</p>
+    <hr>
+
+
+   
+    <label for="Company">CUSTOMER NAME<b></b></label>
+    
+    </br>
+    <label for="psw"><b>CUSTOMER LOCATION</b></label>
+
+    <br>
+    <label for="job type"><b>PRODUCT/SERVICE</b></label>
+    <label for="psw-repeat"><b> QUANTITY SOLD</b></label>
+   
+  </br>
+    <hr>
+    <label for="description"><b>SALES DESCRIPTION</b></label>
+        
+    <label for="Qualification"><b>PAYMENT METHOD</b></label>
+        
+    <br>
+    <label for="vacancy"><b>INVOICE NUMBER</b></label>
+        
+    <br>
+<label for="annual income"><b>TOTAL AMOUNT</b></label>
+    
+   <label for="experience"><b>SALESPERSON NAME</b></label>
+    
+   DATE
+    <label for="email"><b>DATE OF SALE</b></label>
+      
+    <br> 
+     <p><input type = "submit" value = "submit" /></p>
+  <!---- <input type="submit" class="registerbtn" onclick="window.location.href='{{ url_for('addjob') }}';"></input>-->
+  </div>
+  
+  
+</form>
+
+    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
